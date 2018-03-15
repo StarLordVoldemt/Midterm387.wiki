@@ -1,1 +1,1 @@
-My project has taken a routine google search for an ascii table and eliminated a few steps from that process. 
+My project has taken a routine google search for an ascii table and eliminated a few steps from that process by allowing an input of a single character and returning it on the LCD screen as its converted hexadecimal value. I also took code that allows input and updates from the Serial Monitor in the Arduino and applied it to the LCD screen for displaying. 
