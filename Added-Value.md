@@ -1,1 +1,5 @@
-My project has taken a routine google search for an ascii table and eliminated a few steps from that process by allowing an input of a single character and returning it on the LCD screen as its converted hexadecimal value. I also took code that allows input and updates from the Serial Monitor in the Arduino and applied it to the LCD screen for displaying. 
+# The Project as a Whole
+My project has taken a routine google search for an ascii table and eliminated a few steps from that process by allowing an input of a single character and returning it on the LCD screen as its converted hexadecimal value as opposed to opening google and searching for an ascii table and finding the corresponding hex value you are looking for. 
+
+# The Code
+I took code that allows input and updates from the Serial Monitor in the Arduino, found [here](https://forum.arduino.cc/index.php?topic=396450.0), and applied it to the LCD screen for displaying by simply reading in input to the Serial Monitor, and instead displaying to the LCD Screen based on the input. The Serial Monitor takes the input as an ascii value integer and I then made a conditional for each possible int value corresponding to every lower and uppercase letter char and the ten digits 0-9. The full code repository can be found here.  
